@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ToDoList</string>
+
+    <string-array name="categories">
+        <item>Work</item>
+        <item>Study</item>
+        <item>Personal</item>
+        <item>Health</item>
+    </string-array>
+</resources>
